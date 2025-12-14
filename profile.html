@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Family</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f8;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 30px;
+            background-color: lightblue;
+            color: white;
+            margin: 0;
+        }
+
+        .container {
+            width: 85%;
+            margin: auto;
+            padding: 30px 0;
+        }
+
+        .section {
+            background-color: white;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .section img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #2c3e50;
+        }
+
+        .info h2 {
+            margin: 0;
+            color: #2c3e50;
+        }
+
+        .info p {
+            color: #555;
+            line-height: 1.6;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: skyblue;
+            color: white;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .section {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>About Me & My Family</h1>
+
+    <div class="container">
+
+        <!-- Your Photo -->
+        <div class="section">
+            <img src="myphoto.jpg" alt="My Photo">
+            <div class="info">
+                <h2>About Me</h2>
+                <p>
+                    Hello! My name is <b>Your Name</b>. I am a student from <b>Your City</b>.
+                    I enjoy learning new skills and working on personal projects.
+                </p>
+            </div>
+        </div>
+
+        <!-- Father -->
+        <div class="section">
+            <img src="father.jpg" alt="Father Photo">
+            <div class="info">
+                <h2>My Father</h2>
+                <p>
+                    My father’s name is <b>Father’s Name</b>.
+                    He works as a <b>Occupation</b>.
+                    He is very supportive and hardworking.
+                </p>
+            </div>
+        </div>
+
+        <!-- Mother -->
+        <div class="section">
+            <img src="mother.jpg" alt="Mother Photo">
+            <div class="info">
+                <h2>My Mother</h2>
+                <p>
+                    My mother’s name is <b>Mother’s Name</b>.
+                    She is a <b>Occupation</b>.
+                    She takes great care of our family and inspires me every day.
+                </p>
+            </div>
+        </div>
+
+        <!-- Brother -->
+        <div class="section">
+            <img src="brother.jpg" alt="Brother Photo">
+            <div class="info">
+                <h2>My Brother</h2>
+                <p>
+                    My brother’s name is <b>Brother’s Name</b>.
+                    He is currently studying/working as a <b>Details</b>.
+                </p>
+            </div>
+        </div>
+
+        <!-- Sister -->
+        <div class="section">
+            <img src="sister.jpg" alt="Sister Photo">
+            <div class="info">
+                <h2>My Sister</h2>
+                <p>
+                    My sister’s name is <b>Sister’s Name</b>.
+                    She is studying/working as a <b>Details</b>.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2025 | Created by Your Name
+    </footer>
+
+</body>
+</html>

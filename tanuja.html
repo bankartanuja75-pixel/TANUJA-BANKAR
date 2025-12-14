@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me | Tanuja Bankar</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #bbdefb, #e3f2fd);
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(to right, #0d47a1, #1976d2);
+            color: white;
+            text-align: center;
+            padding: 35px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 38px;
+        }
+
+        header p {
+            margin-top: 8px;
+            font-size: 18px;
+        }
+
+        section {
+            width: 85%;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        section h2 {
+            color: #0d47a1;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        section h2 i {
+            margin-right: 12px;
+            color: #1e88e5;
+            font-size: 26px;
+        }
+
+        section p {
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .highlight {
+            color: #1565c0;
+            font-weight: bold;
+        }
+
+        section img {
+            width: 100%;
+            max-width: 600px;
+            display: block;
+            margin: 15px auto;
+            border-radius: 10px;
+        }
+
+        /* Animated Button */
+        .btn {
+            margin-top: 15px;
+            padding: 10px 22px;
+            border: none;
+            border-radius: 25px;
+            background: linear-gradient(to right, #1e88e5, #42a5f5);
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn i {
+            margin-left: 8px;
+        }
+
+        .btn:hover {
+            background: linear-gradient(to right, #0d47a1, #1e88e5);
+            transform: scale(1.1);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+        }
+
+        footer {
+            background-color: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1><i class="fa-solid fa-user"></i> About Me</h1>
+    <p>Personal Profile of Tanuja Bankar</p>
+</header>
+
+<section>
+    <h2><i class="fa-solid fa-id-card"></i> Personal Information</h2>
+    <p>
+        My name is <span class="highlight">Tanuja Somnath Bankar</span>.  
+        I am 18 years old and live in Puntamba.  
+        My father’s name is <span class="highlight">Somnath Laxman Bankar</span>.
+    </p>
+    <button class="btn"><a href=profile.html>Know More</a> <i class="fa-solid fa-arrow-right"></i></button>
+</section>
+
+<section>
+    <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+    <p>
+        I am studying <span class="highlight">First Year Electrical Engineering</span>  
+        at <span class="highlight">Sanjivani College of Engineering, Kopargaon</span>.  
+        I learned HTML and JavaScript in 12th standard.
+    </p>
+    <img src="sanjivani.jpg" alt="College Image">
+    <button class="btn"> <a href="https://sanjivanicoe.org.in">View College</a> <i class="fa-solid fa-building-columns"></i></button>
+</section>
+
+<section>
+    <h2><i class="fa-solid fa-star"></i> Personal Qualities</h2>
+    <p>
+       I consider myself motivated, responsible, friendly, and creative. 
+       I enjoy working with others and I am always willing to learn new things.
+    </p>
+    <img src="motivated.jpg"></img>
+    <button class="btn">My Strengths <i class="fa-solid fa-thumbs-up"></i></button>
+</section>
+
+<section>
+    <h2><i class="fa-solid fa-music"></i> Interests & Hobbies</h2>
+    <p>
+       In my free time, I enjoy listening to music, singing, dancing, and acting.
+       These hobbies help me relax, learn, and improve my skills. I also like playing games. 
+    </p>
+    <button class="btn">My Hobbies <i class="fa-solid fa-headphones"></i></button>
+</section>
+
+<section>
+    <h2><i class="fa-solid fa-code"></i> Skills & Strengths</h2>
+    <p>
+        I can speak <span class="highlight">Marathi, Hindi, and English</span>.  
+        I have basic knowledge of coding and Information Technology.
+    </p>
+    <button class="btn">My Skills <i class="fa-solid fa-laptop-code"></i></button>
+</section>
+
+<section>
+    <h2><i class="fa-solid fa-bullseye"></i> Goals</h2>
+    <p>
+       My dream is to become a famous personality. My short-term goal is to 
+       maintain my CGPA above 9. I aim to continue growin singing and music.
+        
+    </p>
+    <button class="btn">My Goals <i class="fa-solid fa-flag-checkered"></i></button>
+</section>
+
+<footer>
+    © 2025 | Designed by Tanuja Bankar
+</footer>
+
+</body>
+</html>
